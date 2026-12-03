@@ -1,0 +1,20 @@
+
+.venv/
+.venv-1/
+venv/
+
+*.csv
+datas/
+
+
+__pycache__/
+*.pyc
+
+# Binaire généré par la compilation du C++ original (agent/)
+agent/bibliotheque
+
+# Artefacts de compilation du module pybind11 (Partie 3)
+partie3/build/
+*.so
+*.pyd
+.pytest_cache/
